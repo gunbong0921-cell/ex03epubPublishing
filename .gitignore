@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environment
+.epubvenv/
+
+# Generated output
+saveResult/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
